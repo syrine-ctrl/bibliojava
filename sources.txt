@@ -1,0 +1,16 @@
+.\src\api\LivreAPIResult.java
+.\src\api\OpenLibraryResponse.java
+.\src\api\OpenLibraryService.java
+.\src\dao\DBConnection.java
+.\src\dao\EmpruntDAO.java
+.\src\dao\LivreDAO.java
+.\src\dao\MembreDAO.java
+.\src\model\Emprunt.java
+.\src\model\Livre.java
+.\src\model\Membre.java
+.\src\view\EmpruntPanel.java
+.\src\view\LivrePanel.java
+.\src\view\MainFrame.java
+.\src\view\MembrePanel.java
+.\src\Main.java
+.\src\SetupDB.java
